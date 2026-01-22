@@ -1,0 +1,8 @@
+{
+  "name": "parabank",
+  "base_url": "https://parabank.parasoft.com",
+  "credentials": {
+    "user": "john",
+    "password": "demo"
+  }
+}

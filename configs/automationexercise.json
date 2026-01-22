@@ -1,0 +1,8 @@
+{
+  "name": "automationexercise",
+  "base_url": "https://automationexercise.com",
+  "credentials": {
+    "user": "demo_user",
+    "password": "demo_pass"
+  }
+}
